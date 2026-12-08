@@ -126,7 +126,7 @@ class FitJsTests {
 
     @Test
     fun profileVersionMatchesTheGeneratedProfile() {
-        assertEquals("21.221.0", fitProfileVersion())
+        assertEquals("21.223.0", fitProfileVersion())
     }
 
     @Test
